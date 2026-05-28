@@ -97,6 +97,10 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Config.cs" />
+    <Compile Include="Handlers\MapHandlers.cs" />
+    <Compile Include="Handlers\PlayerHandlers.cs" />
+    <Compile Include="Handlers\ServerHandlers.cs" />
+    <Compile Include="InfinityStatus.cs" />
     <Compile Include="Plugin.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
