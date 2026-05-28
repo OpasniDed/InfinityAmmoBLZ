@@ -7,11 +7,11 @@ namespace InfinityAmmoBLZ
     {
         public bool IsEnabled { get; set; } = true;
         public bool Debug { get; set; } = false;
-        [Description("С какого момента патроны становятся бесконечными")]
+        [Description("When ammos starting to be infinity")]
         public int Minutes { get; set; } = 1;
-        [Description("Бродкаст")]
+        [Description("Broadcast")]
         public string Broadcast { get; set; } = "Патроны стали бесконечными";
-        [Description("Длительность бродкаста")]
+        [Description("Broadcast duration")]
         public ushort BroadcastDuration { get; set; } = 5;
     }
 }
